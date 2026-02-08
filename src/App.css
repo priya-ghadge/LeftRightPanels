@@ -1,0 +1,34 @@
+body{
+  font-family: sans-serif;
+}
+
+.mainContainer{
+  color: #818181;
+  display: flex;
+}
+.yearContainer{
+  list-style-type: none;
+  height: 100vh;
+  /* width: 200px; */
+  overflow-x: hidden;
+  padding: 10px 10px;
+}
+.yearList{
+  padding: 10px 10px;
+  font-size: 18px;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+.yearList:hover {
+    color: #f1f1f1;
+    background-color: #575757;
+    cursor: pointer;
+}
+.selected{
+  padding: 10px 10px;
+  font-size: 18px;
+  transition: 0.3s;
+  border-radius: 4px;
+  background-color: #575757;
+}
